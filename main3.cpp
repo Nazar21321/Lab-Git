@@ -85,7 +85,7 @@ int main()
 
     try
     {
-        cout << "Введіть n: ";
+        cout << "Введіть значення n: ";
         cin >> n;
         checkValidInput();
         checkValidParams(n);
